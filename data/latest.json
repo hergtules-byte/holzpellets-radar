@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:27:16+01:00",
+  "updated_at": "2026-12-03T08:33:32+01:00",
   "results": [
     {
       "id": "4eb11e96",
@@ -97,260 +97,260 @@
       "state": "Brandenburg",
       "term": "Holz",
       "page": 1,
+      "total": 4,
+      "received": 4
+    },
+    {
+      "state": "Brandenburg",
+      "term": "BKS",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Brandenburg",
+      "term": "Braunkohlestaub",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Brandenburg",
+      "term": "Kohle",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Brandenburg",
+      "term": "Briketts",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Holzpellets",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Holzpelletlieferung",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Pelletlieferung",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Pellets",
+      "page": 1,
+      "total": 4,
+      "received": 4
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Holzhackschnitzel",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Holzbrennstoffe",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Brennstoffe auf Holzbasis",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Holz",
+      "page": 1,
+      "total": 4,
+      "received": 4
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "BKS",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Braunkohlestaub",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Kohle",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "term": "Briketts",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Sachsen",
+      "term": "Holzpellets",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Sachsen",
+      "term": "Holzpelletlieferung",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Sachsen",
+      "term": "Pelletlieferung",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Sachsen",
+      "term": "Pellets",
+      "page": 1,
+      "total": 2,
+      "received": 2
+    },
+    {
+      "state": "Sachsen",
+      "term": "Holzhackschnitzel",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Sachsen",
+      "term": "Holzbrennstoffe",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Sachsen",
+      "term": "Brennstoffe auf Holzbasis",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Sachsen",
+      "term": "Holz",
+      "page": 1,
       "total": 7,
       "received": 7
     },
     {
-      "state": "Brandenburg",
+      "state": "Sachsen",
       "term": "BKS",
       "page": 1,
       "total": 0,
       "received": 0
     },
     {
-      "state": "Brandenburg",
+      "state": "Sachsen",
       "term": "Braunkohlestaub",
       "page": 1,
       "total": 0,
       "received": 0
     },
     {
-      "state": "Brandenburg",
+      "state": "Sachsen",
       "term": "Kohle",
       "page": 1,
       "total": 0,
       "received": 0
     },
     {
-      "state": "Brandenburg",
+      "state": "Sachsen",
       "term": "Briketts",
       "page": 1,
       "total": 0,
       "received": 0
     },
     {
-      "state": "Mecklenburg-Vorpommern",
+      "state": "Sachsen-Anhalt",
       "term": "Holzpellets",
       "page": 1,
       "total": 0,
       "received": 0
     },
     {
-      "state": "Mecklenburg-Vorpommern",
+      "state": "Sachsen-Anhalt",
       "term": "Holzpelletlieferung",
       "page": 1,
       "total": 0,
       "received": 0
     },
     {
-      "state": "Mecklenburg-Vorpommern",
+      "state": "Sachsen-Anhalt",
       "term": "Pelletlieferung",
       "page": 1,
       "total": 0,
       "received": 0
     },
     {
-      "state": "Mecklenburg-Vorpommern",
-      "term": "Pellets",
-      "page": 1,
-      "total": 4,
-      "received": 4
-    },
-    {
-      "state": "Mecklenburg-Vorpommern",
-      "term": "Holzhackschnitzel",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Mecklenburg-Vorpommern",
-      "term": "Holzbrennstoffe",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Mecklenburg-Vorpommern",
-      "term": "Brennstoffe auf Holzbasis",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Mecklenburg-Vorpommern",
-      "term": "Holz",
-      "page": 1,
-      "total": 4,
-      "received": 4
-    },
-    {
-      "state": "Mecklenburg-Vorpommern",
-      "term": "BKS",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Mecklenburg-Vorpommern",
-      "term": "Braunkohlestaub",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Mecklenburg-Vorpommern",
-      "term": "Kohle",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Mecklenburg-Vorpommern",
-      "term": "Briketts",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen",
-      "term": "Holzpellets",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen",
-      "term": "Holzpelletlieferung",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen",
-      "term": "Pelletlieferung",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen",
+      "state": "Sachsen-Anhalt",
       "term": "Pellets",
       "page": 1,
       "total": 2,
       "received": 2
     },
     {
-      "state": "Sachsen",
+      "state": "Sachsen-Anhalt",
       "term": "Holzhackschnitzel",
       "page": 1,
       "total": 0,
       "received": 0
     },
     {
-      "state": "Sachsen",
+      "state": "Sachsen-Anhalt",
       "term": "Holzbrennstoffe",
       "page": 1,
       "total": 0,
       "received": 0
     },
     {
-      "state": "Sachsen",
+      "state": "Sachsen-Anhalt",
       "term": "Brennstoffe auf Holzbasis",
       "page": 1,
       "total": 0,
       "received": 0
     },
     {
-      "state": "Sachsen",
+      "state": "Sachsen-Anhalt",
       "term": "Holz",
       "page": 1,
       "total": 6,
       "received": 6
-    },
-    {
-      "state": "Sachsen",
-      "term": "BKS",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen",
-      "term": "Braunkohlestaub",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen",
-      "term": "Kohle",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen",
-      "term": "Briketts",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen-Anhalt",
-      "term": "Holzpellets",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen-Anhalt",
-      "term": "Holzpelletlieferung",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen-Anhalt",
-      "term": "Pelletlieferung",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen-Anhalt",
-      "term": "Pellets",
-      "page": 1,
-      "total": 2,
-      "received": 2
-    },
-    {
-      "state": "Sachsen-Anhalt",
-      "term": "Holzhackschnitzel",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen-Anhalt",
-      "term": "Holzbrennstoffe",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen-Anhalt",
-      "term": "Brennstoffe auf Holzbasis",
-      "page": 1,
-      "total": 0,
-      "received": 0
-    },
-    {
-      "state": "Sachsen-Anhalt",
-      "term": "Holz",
-      "page": 1,
-      "total": 4,
-      "received": 4
     },
     {
       "state": "Sachsen-Anhalt",
@@ -479,9 +479,9 @@
     "other_fuels_bks_coal_briquettes": 0,
     "errors": 0,
     "national_source_results": 0,
-    "national_source_publication_day": "2026-12-01",
+    "national_source_publication_day": "2026-12-02",
     "ted_source_results": 1,
-    "ted_source_since": "20261003",
+    "ted_source_since": "20261004",
     "ted_source_queries": 12,
     "ted_source_raw_notices": 51,
     "ted_source_errors": 0,
