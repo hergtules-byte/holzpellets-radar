@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-03T08:33:32+01:00",
+  "updated_at": "2026-12-04T07:10:02+01:00",
   "results": [
-    {
-      "id": "4eb11e96",
-      "state": "Mecklenburg-Vorpommern",
-      "title": "Biomassekesselanlage 2x 1400 kW Leistung",
-      "original_title": "Biomassekesselanlage 2x 1400 kW Leistung",
-      "buyer": "Bützower Wärme GmbH",
-      "place": "Bützow",
-      "deadline": "Angebotsfrist",
-      "published": "2026-11-03",
-      "url": "https://vergabeweiser.de/ausschreibung/biomassekesselanlage-2x-1400-kw-leistung-4eb11e96",
-      "documents_url": "https://evergabe-mv.de/Satellite/notice/CXVHYH3DYH2920RM/documents",
-      "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3c38f8a4-33ad-4037-8c71-f4352e88deb0",
-      "description": "Lieferung und Montageleistung einer Holzhackschnitzelfeuerungsanlagen mit jeweils 1.400 kW Nennwärmeleistung (zusammen 2.800 kW)",
-      "cpv": "09324000",
-      "gewerk": "Strom, Gas und Brennstoffe",
-      "estimated_value": null,
-      "search_term": "Pellets",
-      "woodpellet_check": "Holzhackschnitzel – prüfen",
-      "source": "Vergabeweiser"
-    },
     {
       "id": "740051-2026",
       "state": "Sachsen",
@@ -69,8 +49,8 @@
       "state": "Brandenburg",
       "term": "Pellets",
       "page": 1,
-      "total": 4,
-      "received": 4
+      "total": 3,
+      "received": 3
     },
     {
       "state": "Brandenburg",
@@ -153,8 +133,8 @@
       "state": "Mecklenburg-Vorpommern",
       "term": "Pellets",
       "page": 1,
-      "total": 4,
-      "received": 4
+      "total": 3,
+      "received": 3
     },
     {
       "state": "Mecklenburg-Vorpommern",
@@ -181,8 +161,8 @@
       "state": "Mecklenburg-Vorpommern",
       "term": "Holz",
       "page": 1,
-      "total": 4,
-      "received": 4
+      "total": 3,
+      "received": 3
     },
     {
       "state": "Mecklenburg-Vorpommern",
@@ -433,8 +413,8 @@
       "state": "Thüringen",
       "term": "Holz",
       "page": 1,
-      "total": 7,
-      "received": 7
+      "total": 6,
+      "received": 6
     },
     {
       "state": "Thüringen",
@@ -469,19 +449,19 @@
     "states": 5,
     "search_terms": 12,
     "search_requests": 60,
-    "candidates": 43,
-    "detail_requests": 43,
-    "total_results": 2,
+    "candidates": 39,
+    "detail_requests": 39,
+    "total_results": 1,
     "cross_source_duplicates_merged": 0,
     "confirmed_woodpellets": 0,
     "cpv_wood_fuels": 1,
-    "manual_review": 1,
+    "manual_review": 0,
     "other_fuels_bks_coal_briquettes": 0,
     "errors": 0,
     "national_source_results": 0,
-    "national_source_publication_day": "2026-12-02",
+    "national_source_publication_day": "2026-12-03",
     "ted_source_results": 1,
-    "ted_source_since": "20261004",
+    "ted_source_since": "20261005",
     "ted_source_queries": 12,
     "ted_source_raw_notices": 51,
     "ted_source_errors": 0,
