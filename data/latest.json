@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:38:56+01:00",
+  "updated_at": "2026-12-09T19:55:15+01:00",
   "results": [
     {
       "id": "740051-2026",
@@ -49,8 +49,8 @@
       "state": "Brandenburg",
       "term": "Pellets",
       "page": 1,
-      "total": 2,
-      "received": 2
+      "total": 3,
+      "received": 3
     },
     {
       "state": "Brandenburg",
@@ -133,8 +133,8 @@
       "state": "Mecklenburg-Vorpommern",
       "term": "Pellets",
       "page": 1,
-      "total": 2,
-      "received": 2
+      "total": 1,
+      "received": 1
     },
     {
       "state": "Mecklenburg-Vorpommern",
@@ -161,8 +161,8 @@
       "state": "Mecklenburg-Vorpommern",
       "term": "Holz",
       "page": 1,
-      "total": 3,
-      "received": 3
+      "total": 4,
+      "received": 4
     },
     {
       "state": "Mecklenburg-Vorpommern",
@@ -413,8 +413,8 @@
       "state": "Thüringen",
       "term": "Holz",
       "page": 1,
-      "total": 4,
-      "received": 4
+      "total": 3,
+      "received": 3
     },
     {
       "state": "Thüringen",
@@ -459,9 +459,9 @@
     "other_fuels_bks_coal_briquettes": 0,
     "errors": 0,
     "national_source_results": 0,
-    "national_source_publication_day": "2026-12-07",
+    "national_source_publication_day": "2026-12-08",
     "ted_source_results": 1,
-    "ted_source_since": "20261009",
+    "ted_source_since": "20261010",
     "ted_source_queries": 12,
     "ted_source_raw_notices": 40,
     "ted_source_errors": 0,
