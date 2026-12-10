@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:55:15+01:00",
+  "updated_at": "2026-12-10T21:50:52+01:00",
   "results": [
     {
       "id": "740051-2026",
@@ -22,7 +22,9 @@
       "source": "TED"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Bekanntmachungsservice: HTTPSConnectionPool(host='oeffentlichevergabe.de', port=443): Max retries exceeded with url: /api/notice-exports?pubDay=2026-12-09&format=csv.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='oeffentlichevergabe.de', port=443) at 0x7bf56a83d760>, 'Connection to oeffentlichevergabe.de timed out. (connect timeout=20)'))"
+  ],
   "search_stats": [
     {
       "state": "Brandenburg",
@@ -301,8 +303,8 @@
       "state": "Sachsen-Anhalt",
       "term": "Pellets",
       "page": 1,
-      "total": 2,
-      "received": 2
+      "total": 0,
+      "received": 0
     },
     {
       "state": "Sachsen-Anhalt",
@@ -449,21 +451,21 @@
     "states": 5,
     "search_terms": 12,
     "search_requests": 60,
-    "candidates": 32,
-    "detail_requests": 32,
+    "candidates": 30,
+    "detail_requests": 30,
     "total_results": 1,
     "cross_source_duplicates_merged": 0,
     "confirmed_woodpellets": 0,
     "cpv_wood_fuels": 1,
     "manual_review": 0,
     "other_fuels_bks_coal_briquettes": 0,
-    "errors": 0,
+    "errors": 1,
     "national_source_results": 0,
-    "national_source_publication_day": "2026-12-08",
+    "national_source_publication_day": null,
     "ted_source_results": 1,
-    "ted_source_since": "20261010",
+    "ted_source_since": "20261011",
     "ted_source_queries": 12,
-    "ted_source_raw_notices": 40,
+    "ted_source_raw_notices": 45,
     "ted_source_errors": 0,
     "vergabeweiser_paused_until": null
   }
