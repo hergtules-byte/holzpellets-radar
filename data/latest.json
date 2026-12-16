@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:07:28+01:00",
+  "updated_at": "2026-12-16T16:58:03+01:00",
   "results": [
     {
       "id": "740051-2026",
@@ -22,7 +22,9 @@
       "source": "TED"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Bekanntmachungsservice: HTTPSConnectionPool(host='oeffentlichevergabe.de', port=443): Max retries exceeded with url: /api/notice-exports?pubDay=2026-12-15&format=csv.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='oeffentlichevergabe.de', port=443) at 0x796371535190>, 'Connection to oeffentlichevergabe.de timed out. (connect timeout=20)'))"
+  ],
   "search_stats": [
     {
       "state": "Brandenburg",
@@ -77,8 +79,8 @@
       "state": "Brandenburg",
       "term": "Holz",
       "page": 1,
-      "total": 3,
-      "received": 3
+      "total": 2,
+      "received": 2
     },
     {
       "state": "Brandenburg",
@@ -413,8 +415,8 @@
       "state": "Thüringen",
       "term": "Holz",
       "page": 1,
-      "total": 2,
-      "received": 2
+      "total": 1,
+      "received": 1
     },
     {
       "state": "Thüringen",
@@ -449,17 +451,17 @@
     "states": 5,
     "search_terms": 12,
     "search_requests": 60,
-    "candidates": 25,
-    "detail_requests": 25,
+    "candidates": 23,
+    "detail_requests": 23,
     "total_results": 1,
     "cross_source_duplicates_merged": 0,
     "confirmed_woodpellets": 0,
     "cpv_wood_fuels": 1,
     "manual_review": 0,
     "other_fuels_bks_coal_briquettes": 0,
-    "errors": 0,
+    "errors": 1,
     "national_source_results": 0,
-    "national_source_publication_day": "2026-12-15",
+    "national_source_publication_day": null,
     "ted_source_results": 1,
     "ted_source_since": "20261017",
     "ted_source_queries": 12,
