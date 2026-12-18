@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:40:05+01:00",
+  "updated_at": "2026-12-18T12:16:10+01:00",
   "results": [
     {
       "id": "740051-2026",
@@ -22,9 +22,7 @@
       "source": "TED"
     }
   ],
-  "errors": [
-    "Bekanntmachungsservice: HTTPSConnectionPool(host='oeffentlichevergabe.de', port=443): Max retries exceeded with url: /api/notice-exports?pubDay=2026-12-16&format=csv.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='oeffentlichevergabe.de', port=443) at 0x79172cc3d040>, 'Connection to oeffentlichevergabe.de timed out. (connect timeout=20)'))"
-  ],
+  "errors": [],
   "search_stats": [
     {
       "state": "Brandenburg",
@@ -79,8 +77,8 @@
       "state": "Brandenburg",
       "term": "Holz",
       "page": 1,
-      "total": 3,
-      "received": 3
+      "total": 4,
+      "received": 4
     },
     {
       "state": "Brandenburg",
@@ -163,8 +161,8 @@
       "state": "Mecklenburg-Vorpommern",
       "term": "Holz",
       "page": 1,
-      "total": 5,
-      "received": 5
+      "total": 4,
+      "received": 4
     },
     {
       "state": "Mecklenburg-Vorpommern",
@@ -247,8 +245,8 @@
       "state": "Sachsen",
       "term": "Holz",
       "page": 1,
-      "total": 4,
-      "received": 4
+      "total": 5,
+      "received": 5
     },
     {
       "state": "Sachsen",
@@ -451,21 +449,21 @@
     "states": 5,
     "search_terms": 12,
     "search_requests": 60,
-    "candidates": 22,
-    "detail_requests": 22,
+    "candidates": 23,
+    "detail_requests": 23,
     "total_results": 1,
     "cross_source_duplicates_merged": 0,
     "confirmed_woodpellets": 0,
     "cpv_wood_fuels": 1,
     "manual_review": 0,
     "other_fuels_bks_coal_briquettes": 0,
-    "errors": 1,
+    "errors": 0,
     "national_source_results": 0,
-    "national_source_publication_day": null,
+    "national_source_publication_day": "2026-12-17",
     "ted_source_results": 1,
-    "ted_source_since": "20261018",
+    "ted_source_since": "20261019",
     "ted_source_queries": 12,
-    "ted_source_raw_notices": 42,
+    "ted_source_raw_notices": 46,
     "ted_source_errors": 0,
     "vergabeweiser_paused_until": null
   }
