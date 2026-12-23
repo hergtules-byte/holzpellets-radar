@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T13:50:14+01:00",
+  "updated_at": "2026-12-23T13:16:05+01:00",
   "results": [
+    {
+      "id": "c586a8e0",
+      "state": "Sachsen-Anhalt",
+      "title": "Sachverständigengutachten für Klimaschutz in Deutschland",
+      "original_title": "Konsultationsprozess gemäß § 26 Abs. 2 BECV",
+      "buyer": "Umweltbundesamt, Referat Z 1.5, Zentrale Vergabestelle",
+      "place": "{'kreis': 'Dessau-Roßlau', 'land': 'Sachsen-Anhalt'}",
+      "deadline": "Angebotsfrist",
+      "published": "2026-12-22",
+      "url": "https://vergabeweiser.de/ausschreibung/konsultationsprozess-gemaess-26-abs-2-becv-c586a8e0",
+      "documents_url": "https://www.evergabe-online.de/tenderdetails.html?id=916049",
+      "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c586a8e0-71b5-4f7d-ad28-ef1a50573096",
+      "description": "Als zentrales Element des Klimaschutzprogramms 2030 der Bundesregierung wurde 2019 ein nationaler Emissionshandel (nEHS) beschlossen. Der nEHS erfasst ab 2021 die Emissionen aus den in Verkehr gebrachten fossilen Brenn- und Kraftstoffen, insbesondere Heizöl, Flüssiggas, Erdgas, Kohle, Benzin, Diesel. Neben den Emissionen der Wärmeerzeugung des Gebäudesektors und der Emissionen von Energie- und Industrieanlagen außerhalb des EU-Emissionshandelssystems (EU-ETS) sind die Emissionen aus fossilen Kraftstoffen im Verkehrsbereich umfasst. Am nEHS nehmen die Inverkehrbringer bzw. Lieferanten der einbezogenen Brenn- und Kraftstoffe und damit nicht die direkten Emittenten teil. Es ist allerdings intendiert, dass die Inverkehrbringer die Kosten des Zertifikaterwerbs vollständig an ihre Endkundinnen*Endkunden weitergeben. Dadurch soll bei diesen Akteurinnen*Akteuren ein Anreiz zu klimaschonendem Verhalten erzeugt werden. Die gesetzliche Grundlage für den nEHS ist das Brennstoffemissionshandelsgesetz (BEHG). Gemäß § 11 Absatz 2 BEHG hat die Bundesregierung die Verordnung über Maßnahmen zur Vermeidung von Carbon-Leakage durch den nEHS (BEHG Carbon-Leakage-Verordnung - BECV) erlassen. Die BECV dient der Festlegung von Maßnahmen zur Vermeidung von Carbon-Leakage und zum Erhalt der grenzüberschreitenden Wettbewerbsfähigkeit betroffener Unternehmen. Gemäß § 26 Abs. 2 BECV konsultiert die Deutsche Emissionshandelsstelle (DEHSt) im Umweltbundesamt als zuständige Stelle seit 2022 die für betroffene Sektoren oder Teilsektoren tätigen Interessenverbände, die Sozialpartner sowie Expertinnen*Experten auf dem Gebiet des Carbon-Leakage-Schutzes und ermöglicht einen Austausch innerhalb dieses Expertenforums, um die Auswirkungen der CO2-Bepreisung und der Beihilfe gemäß BECV auf die Wettbewerbssituation der Unternehmen in Deutschland frühzeitig und kontinuierlich zu ermitteln, insbesondere in Hinblick auf kleinere und mittlere Unternehmen. Dazu legt die Bundesregierung dem Deutschen Bundestag bis zum 30. September eines jeden Jahres einen Bericht vor. Im Rahmen dieses Sachverständigengutachtens soll die DEHSt bei der Konzeption, Durchführung und Aufbereitung des unter 1. beschriebenen Prozesses gemäß. § 26 Abs. 2 BECV im Jahr 2027 unterstützt werden. Die näheren fachlichen Einzelheiten sind der Leistungsbeschreibung zu entnehmen.",
+      "cpv": "",
+      "gewerk": "",
+      "estimated_value": null,
+      "search_term": "Kohle",
+      "woodpellet_check": "BKS / Kohle / Briketts",
+      "source": "Vergabeweiser"
+    },
     {
       "id": "740051-2026",
       "state": "Sachsen",
@@ -22,11 +42,22 @@
       "source": "TED"
     }
   ],
-  "errors": [
-    "Brandenburg / Holzpellets: HTTPSConnectionPool(host='vergabeweiser.de', port=443): Read timed out. (read timeout=45)",
-    "Brandenburg / Holzpelletlieferung: 504 Server Error: Gateway Timeout for url: https://vergabeweiser.de/api/v1/tenders?was=Holzpelletlieferung&land=brandenburg&status=offen&sort=neu&seite=1"
-  ],
+  "errors": [],
   "search_stats": [
+    {
+      "state": "Brandenburg",
+      "term": "Holzpellets",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
+    {
+      "state": "Brandenburg",
+      "term": "Holzpelletlieferung",
+      "page": 1,
+      "total": 0,
+      "received": 0
+    },
     {
       "state": "Brandenburg",
       "term": "Pelletlieferung",
@@ -339,8 +370,8 @@
       "state": "Sachsen-Anhalt",
       "term": "Kohle",
       "page": 1,
-      "total": 0,
-      "received": 0
+      "total": 1,
+      "received": 1
     },
     {
       "state": "Sachsen-Anhalt",
@@ -437,22 +468,22 @@
   "statistics": {
     "states": 5,
     "search_terms": 12,
-    "search_requests": 58,
-    "candidates": 25,
-    "detail_requests": 25,
-    "total_results": 1,
+    "search_requests": 60,
+    "candidates": 26,
+    "detail_requests": 26,
+    "total_results": 2,
     "cross_source_duplicates_merged": 0,
     "confirmed_woodpellets": 0,
     "cpv_wood_fuels": 1,
-    "manual_review": 0,
-    "other_fuels_bks_coal_briquettes": 0,
-    "errors": 2,
+    "manual_review": 1,
+    "other_fuels_bks_coal_briquettes": 1,
+    "errors": 0,
     "national_source_results": 0,
-    "national_source_publication_day": "2026-12-21",
+    "national_source_publication_day": "2026-12-22",
     "ted_source_results": 1,
-    "ted_source_since": "20261023",
+    "ted_source_since": "20261024",
     "ted_source_queries": 12,
-    "ted_source_raw_notices": 49,
+    "ted_source_raw_notices": 48,
     "ted_source_errors": 0,
     "vergabeweiser_paused_until": null
   }
