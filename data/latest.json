@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:16:05+01:00",
+  "updated_at": "2026-12-24T13:24:13+01:00",
   "results": [
     {
       "id": "c586a8e0",
@@ -479,9 +479,9 @@
     "other_fuels_bks_coal_briquettes": 1,
     "errors": 0,
     "national_source_results": 0,
-    "national_source_publication_day": "2026-12-22",
+    "national_source_publication_day": "2026-12-23",
     "ted_source_results": 1,
-    "ted_source_since": "20261024",
+    "ted_source_since": "20261025",
     "ted_source_queries": 12,
     "ted_source_raw_notices": 48,
     "ted_source_errors": 0,
