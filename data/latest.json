@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:09:52+01:00",
+  "updated_at": "2026-12-26T12:39:40+01:00",
   "results": [
     {
       "id": "c586a8e0",
@@ -20,26 +20,6 @@
       "search_term": "Kohle",
       "woodpellet_check": "BKS / Kohle / Briketts",
       "source": "Vergabeweiser"
-    },
-    {
-      "id": "740051-2026",
-      "state": "Sachsen",
-      "title": "Deutschland – Brennstoffe auf Holzbasis – Rahmenvereinbarung Pellets",
-      "original_title": "Deutschland – Brennstoffe auf Holzbasis – Rahmenvereinbarung Pellets",
-      "buyer": "Stadt Leipzig",
-      "place": "DED51, DEU, DED51, DEU",
-      "deadline": "",
-      "published": "2026-10-26",
-      "url": "https://ted.europa.eu/de/notice/-/detail/740051-2026",
-      "documents_url": "",
-      "notice_url": "https://ted.europa.eu/de/notice/-/detail/740051-2026",
-      "description": "",
-      "cpv": "09111400, 90913100",
-      "gewerk": "",
-      "estimated_value": "",
-      "search_term": "TED Search API",
-      "woodpellet_check": "Holzbrennstoff – CPV 09111400",
-      "source": "TED"
     }
   ],
   "errors": [],
@@ -471,19 +451,19 @@
     "search_requests": 60,
     "candidates": 26,
     "detail_requests": 26,
-    "total_results": 2,
+    "total_results": 1,
     "cross_source_duplicates_merged": 0,
     "confirmed_woodpellets": 0,
-    "cpv_wood_fuels": 1,
+    "cpv_wood_fuels": 0,
     "manual_review": 1,
     "other_fuels_bks_coal_briquettes": 1,
     "errors": 0,
     "national_source_results": 0,
-    "national_source_publication_day": "2026-12-24",
-    "ted_source_results": 1,
-    "ted_source_since": "20261026",
+    "national_source_publication_day": "2026-12-25",
+    "ted_source_results": 0,
+    "ted_source_since": "20261027",
     "ted_source_queries": 12,
-    "ted_source_raw_notices": 48,
+    "ted_source_raw_notices": 43,
     "ted_source_errors": 0,
     "vergabeweiser_paused_until": null
   }
